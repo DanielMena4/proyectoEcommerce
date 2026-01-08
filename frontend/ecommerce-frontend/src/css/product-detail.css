@@ -1,0 +1,46 @@
+:root {
+  --font-sans: 'Poppins', Inter, system-ui, sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+.product-detail-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+}
+
+.product-detail-card {
+  max-width: 500px;
+  margin: auto;
+  background: rgb(219, 236, 254);
+  padding: 25px;
+  border-radius: 14px;
+  border-left: 6px solid #000000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.product-detail-card h2 {
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+.product-detail-card p {
+  margin: 8px 0;
+  color: #000000;
+}
+.btn-back {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background-color: #000000;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-back:hover {
+  background-color: #1e40af;
+  transform: scale(1.03);
+}

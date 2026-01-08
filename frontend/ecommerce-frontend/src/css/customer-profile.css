@@ -1,0 +1,30 @@
+:root {
+  --font-sans: 'Poppins', Inter, system-ui, sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+.customer-profile-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #ffffff, #f0fdf4);
+}
+
+.customer-card {
+  max-width: 450px;
+  margin: auto;
+  background: rgb(255, 213, 142);
+  padding: 25px;
+  border-radius: 14px;
+  border-left: 6px solid #000000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.customer-card h2 {
+  margin-bottom: 15px;
+  color: #166534;
+}
+
+.customer-card p {
+  margin: 8px 0;
+  color: #374151;
+}
