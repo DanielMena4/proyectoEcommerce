@@ -1,6 +1,8 @@
 import { useParams, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { getProductById } from "../services/product.service";
+import { getProductById } from "../services/product.service.js";
+import { Link } from "react-router-dom";
+import { useCart } from "../context/CartContext.jsx";
 import "../css/product-detail.css";
 
 export default function ProductDetail() {
@@ -8,6 +10,7 @@ export default function ProductDetail() {
   const navigate = useNavigate();
   const [product, setProduct] = useState(null);
   const [error, setError] = useState(false);
+  const { addToCart } = useCart();
 
   useEffect(() => {
     getProductById(id)
@@ -25,10 +28,7 @@ export default function ProductDetail() {
     <div className="product-detail-page">
       <h2>Detalle del Producto</h2>
 
-      <button
-        className="btn-back"
-        onClick={() => navigate("/products")}
-      >
+      <button className="btn-back" onClick={() => navigate("/products")}>
         ← Volver al listado
       </button>
 
@@ -37,7 +37,15 @@ export default function ProductDetail() {
         <p><strong>Precio:</strong> ${product.price}</p>
         <p><strong>Descripción:</strong> {product.description}</p>
         <p><strong>Stock:</strong> {product.stock}</p>
+
+        <button onClick={() => addToCart(product)}>
+          Agregar al carrito
+        </button>
       </div>
+      
+<Link to="/cart" className="btn-cart">
+  Ver Carrito
+</Link>
     </div>
   );
 }
